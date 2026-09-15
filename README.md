@@ -1,4 +1,7 @@
-# ComfyUI-QuantOps
+# ComfyUI-QuantOps IS NO LONGER NEEDED SO IT HAS BEEN DEPRECATED
+
+## Support for int8 ConvRot quants is built into ComfyUI now
+
 
 Additional quantized tensor layouts and model loaders for ComfyUI. The metadata formats are produced by [convert_to_quant](https://github.com/silveroxides/convert_to_quant).
 
